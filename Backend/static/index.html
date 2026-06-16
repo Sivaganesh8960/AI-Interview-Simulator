@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+AI Interview Simulator
+</title>
+
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="header">
+
+
+<div>
+
+<h1>🤖 AI Interview Simulator</h1>
+
+<p class="sub">
+Upload resume and practice role based AI interview
+</p>
+
+</div>
+
+
+
+<div class="badge">
+
+<span class="dot"></span>
+
+<span id="statusBadge">
+Ready
+</span>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="section">
+
+
+<h2>Upload Resume</h2>
+
+
+<label>
+PDF only
+</label>
+
+
+<input 
+type="file"
+id="resume"
+accept=".pdf">
+
+
+
+<div class="actions">
+
+
+<button 
+class="primary"
+onclick="uploadResume()">
+
+⬆️ Upload
+
+</button>
+
+
+
+<button
+onclick="clearQuestions()">
+
+🧹 Clear
+
+</button>
+
+
+</div>
+
+
+
+<p id="status" class="status">
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="section">
+
+
+<h2>Select Interview Role</h2>
+
+
+
+<select id="role">
+
+
+<option>
+AI ML Engineer
+</option>
+
+
+<option>
+Data Scientist
+</option>
+
+
+<option>
+Data Analyst
+</option>
+
+
+<option>
+Python Developer
+</option>
+
+
+<option>
+Software Developer
+</option>
+
+
+<option>
+Full Stack Developer
+</option>
+
+
+<option>
+Cybersecurity Analyst
+</option>
+
+
+<option>
+Cloud Engineer
+</option>
+
+
+<option>
+DevOps Engineer
+</option>
+
+
+</select>
+
+<div class="actions">
+
+
+<button
+class="primary"
+onclick="startInterview()">
+
+🎙️ Start Interview
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div id="questions">
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="/static/script.js"></script>
+
+
+</body>
+
+
+</html>
